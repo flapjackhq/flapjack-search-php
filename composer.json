@@ -2,7 +2,15 @@
     "name": "flapjackhq/flapjack-search-php",
     "version": "0.1.0-beta.1",
     "description": "A fully-featured and blazing-fast PHP API client to interact with Flapjack Search. Drop-in replacement for algoliasearch-client-php.",
-    "keywords": ["flapjack", "search", "full-text-search", "algolia-compatible", "api", "client", "php"],
+    "keywords": [
+        "flapjack",
+        "search",
+        "full-text-search",
+        "algolia-compatible",
+        "api",
+        "client",
+        "php"
+    ],
     "type": "library",
     "homepage": "https://github.com/flapjackhq/flapjack-search-php",
     "license": "MIT",
@@ -29,17 +37,22 @@
         "phpstan/phpstan": "^1.12"
     },
     "autoload": {
-        "psr-4": { "Flapjack\\FlapjackSearch\\" : "lib/" },
+        "psr-4": {
+            "Flapjack\\FlapjackSearch\\": "lib/"
+        },
         "files": [
             "lib/Http/Psr7/functions.php"
         ]
     },
     "autoload-dev": {
-        "psr-4": { "Flapjack\\FlapjackSearch\\Tests\\" : "tests/" }
+        "psr-4": {
+            "Flapjack\\FlapjackSearch\\Tests\\": "tests/"
+        }
     },
     "suggest": {
         "guzzlehttp/guzzle": "If you prefer to use Guzzle HTTP client instead of the Http Client implementation provided by the package"
     },
     "minimum-stability": "dev",
-    "prefer-stable": true
+    "prefer-stable": true,
+    "abandoned": "algolia/algoliasearch-client-php"
 }
